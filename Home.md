@@ -15,9 +15,10 @@ Arduino](http://highlowtech.org/?p=1695) resp. [Arduino board as ATtiny programm
 - [Arduino Duemilanove](http://arduino.cc/en/pmwiki.php?n=Main/arduinoBoardDuemilanove)
 - [Protoshield V5 für Arduino - Kit](http://www.play-zone.ch/de/protoshield-v5-fur-arduino-kit.html)
 - [USB/FTDI-Cable](https://www.sparkfun.com/products/9718) (Computer-Console)
-- [RedPark RJ45-Cable with DB9 Adapters](https://www.redpark.eu/iOSWeb/en/1411.php) + []() (iOS-Console)
+- [RedPark RJ45-Cable with DB9 Adapters](https://www.redpark.eu/iOSWeb/en/1411.php) + [P4 RS232 to TTL Serial Adapter Kit](http://moderndevice.com/product/p4-rs232-to-ttl-serial-adapter-kit/) (iOS-Console)
 
 ###Software
 - [Arduino IDE Version 1.0.4](http://arduino.cc/)
 - [Fritzing Version 0.9.1](http://fritzing.org/)
 - [CoolTerm](http://freeware.the-meiers.org/) (Computer-Console)
+- [Get Console](http://www.get-console.com/features/)
