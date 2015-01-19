@@ -14,7 +14,10 @@ Arduino](http://highlowtech.org/?p=1695) resp. [Arduino board as ATtiny programm
 ###Hardware
 - [Arduino Duemilanove](http://arduino.cc/en/pmwiki.php?n=Main/arduinoBoardDuemilanove)
 - [Protoshield V5 für Arduino - Kit](http://www.play-zone.ch/de/protoshield-v5-fur-arduino-kit.html)
+- [USB/FTDI-Cable](https://www.sparkfun.com/products/9718) (Computer-Console)
+- []() + []() (iOS-Console)
 
 ###Software
 - [Arduino IDE Version 1.0.4](http://arduino.cc/)
 - [Fritzing Version 0.9.1](http://fritzing.org/)
+- [CoolTerm](http://freeware.the-meiers.org/) (Computer-Console)
