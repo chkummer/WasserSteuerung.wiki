@@ -22,3 +22,6 @@ Arduino](http://highlowtech.org/?p=1695) resp. [Arduino board as ATtiny programm
 - [Fritzing Version 0.9.1](http://fritzing.org/)
 - [CoolTerm](http://freeware.the-meiers.org/) (Computer-Konsole) 
 - [Get Console](http://www.get-console.com/features/) (iOS-Konsole)
+
+##Der Aufbau
+###Prototyp 1
