@@ -28,4 +28,4 @@ Arduino](http://highlowtech.org/?p=1695) resp. [Arduino board as ATtiny programm
 Das Magnetventil hat ein 3/4-Zoll Gewinde, meine bisherige Installation (Wasserleitung und Wasserfilter) war mit 1/2-Zoll Gewinden ausgestattet. Also ab in den Baumarkt und Adapter (Teflonband und Gummiringe hatte ich schon) kaufen. Testen ob die Adapter und Magnetventil auch unter Druck dicht bleiben. Und testen ob der Druck für das Magnetventil ausreicht (sowie welche Polung für den Magent verwendet werden soll). Wenn wir schon dabei sind messen wir gleich mal den Strom: 170mA (bei 12VDC).
 
 ###Prototyp 1
-Beim Prototyp 1 ging es vor allem um ein 'Gefühl' für die Werte welche als dem Analog-/Digital-Wandler 'purzeln' wenn man den 'Sensor' in der Luft respektive ins Wasser hält. 
+Beim Prototyp 1 ging es vor allem um ein 'Gefühl' für die Werte welche als dem Analog-/Digital-Wandler 'purzeln' wenn man den 'Sensor' in der Luft respektive ins Wasser hält. [[Details und Fotos zum Prototyp 1|Prototyp 1]]
