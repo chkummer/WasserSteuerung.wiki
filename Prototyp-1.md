@@ -12,3 +12,4 @@ Hier der Schematische Aufbau:
 
 ...und zum Schluss noch ein Foto des Versuchaufbaus:
 
+![Foto des Aufbaus](https://www.dropbox.com/sh/75vggns7myh18lq/AAAqS6_WwCcMLLqCGZH6uXYpa?dl=0)
