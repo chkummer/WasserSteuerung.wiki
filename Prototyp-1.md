@@ -6,4 +6,6 @@ Hier der Schematische Aufbau:
 
 ![Schaltplan](https://github.com/chkummer/WasserSteuerung/blob/master/hardware/WasserSensor_Prototyp1_Schaltplan.png)
 
-Und hier der
+Und hier der Aufbau auf der Steckplatine: 
+
+![Steckplatine](https://github.com/chkummer/WasserSteuerung/blob/master/hardware/WasserSensor_Prototyp1_Steckplatine.png)
