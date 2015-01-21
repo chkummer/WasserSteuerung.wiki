@@ -1,3 +1,3 @@
-[[Hauptseite|Home]]
-[[Vorarbeiten|Vorarbeiten]]
-[[Prototyp 1|Prototyp 1]]
+* [[Hauptseite|Home]]
+* [[Vorarbeiten|Vorarbeiten]]
+* [[Prototyp 1|Prototyp 1]]
