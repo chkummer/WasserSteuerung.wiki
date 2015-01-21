@@ -1,6 +1,6 @@
 #Vorarbeiten
 
-Das Magnetventil hat ein 3/4-Zoll Gewinde, meine bisherige Installation (Wasserleitung und Wasserfilter) war mit 1/2-Zoll Gewinden ausgestattet. 
+Das Magnetventil hat ein 3/4-Zoll Gewinde, meine bisherige Installation (Wasserleitung und Wasserfilter) war mit 1/2-Zoll Gewinden ausgestattet ([Das Zoll und das Rohr](http://www.gewinde-normen.de/zoll-rohr.html)). 
 
 ![Gewinde Wasseranschluss](https://cloud.githubusercontent.com/assets/152939/5843676/66684ca4-a1ae-11e4-837b-a8cab4c09526.jpg)
 
