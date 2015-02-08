@@ -31,4 +31,4 @@ Bei den Vorarbeiten ging es die mechanischen Probleme zu lösen und das Magnetve
 Beim Prototyp 1 ging es vor allem um ein 'Gefühl' für die Werte welche als dem Analog-/Digital-Wandler 'purzeln' wenn man den 'Sensor' in der Luft respektive ins Wasser hält. [[Details und Fotos zum Prototyp 1|Prototyp 1]]
 
 ###Prototyp 2
-Beim Prototyp 2 wollte ich vor allem mal auf den ATtiny85 wechseln, die Elektronik drum herum 1(2V nach 5V Wandler und die Ventil-Ansteuerung) Bauen und Testen. [[Details und Fotos zum Prototyp 2|Prototyp 2]]
+Beim Prototyp 2 wollte ich vor allem mal auf den ATtiny85 wechseln, die Elektronik drum herum (12V nach 5V Wandler und die Ventil-Ansteuerung) Bauen und Testen. [[Details und Fotos zum Prototyp 2|Prototyp 2]]
