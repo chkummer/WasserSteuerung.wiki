@@ -32,3 +32,6 @@ Beim Prototyp 1 ging es vor allem um ein 'Gefühl' für die Werte welche als dem
 
 ###Prototyp 2
 Beim Prototyp 2 wollte ich vor allem mal auf den ATtiny85 wechseln, die Elektronik drum herum (12V nach 5V Wandler und die Ventil-Ansteuerung) Bauen und Testen. [[Details und Fotos zum Prototyp 2|Prototyp 2]]
+
+###Prototyp 3
+Nun soll das ganze auf einer Lochrasterplatine aufgebaut werden. [[Details und Fotos zum Prototyp 3|Prototyp 3]]
